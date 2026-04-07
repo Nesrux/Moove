@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/Css/style.css">
+    <title>Moove</title>
+</head>
+<body>
+
+<header class="navbar">
+    <img id="logo" src="assets/imgs/novalogo_moove-removebg.png" alt="logomoove">
+    
+    <input type="checkbox" id="menu-toggle" hidden>
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <div class="menu-container">
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Como funciona</a></li>
+                <li><a href="#">Explorar Destinos</a></li>
+            </ul>
+        </nav>
+        <div class="nav-auth">
+            <a href="#" class="btn-text">Cadastro</a>
+            <a href="#" class="btn-primary">Login</a>
+        </div>
+    </div>
+</header>
+
+    <section class="hero-section">
+    <div class="hero-content">
+        <h1><span>Planeje sua viagem <br>do seu jeito</span></h1>
+        <p>A moove te ajuda a entender os custos, organizar seu roteiro de viagem e dar o primeiro passo para viajar.</p>
+    </div>
+    <div class="hero-image">
+        <img src="assets/imgs/img_home.svg" alt="Pessoas planejando viagem">
+    </div>
+</section>
+
+
+<div id="cookie-banner" class="cookie-banner">
+    <img src="https://cdn-icons-png.flaticon.com/512/548/548427.png" alt="cookie" class="cookie-img">
+    <p>Utilizamos cookies para melhorar sua experiência. Ao continuar navegando, você concorda com nossa política de privacidade.</p>
+    <button onclick="acceptCookies()">Aceitar</button>
+</div>
+<script src="assets/js/script.js"></script>    
+</body>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+</html>

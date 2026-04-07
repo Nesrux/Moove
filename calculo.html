@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moove | Cálculo de viagem</title>
+    <link rel="stylesheet" href="calculo.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-content">
+        <a href="index.html" class="brand" aria-label="Página inicial da Moove">
+          <img src="assets/imgs/novalogo_moove-removebg.png" alt="Logo Moove" />
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="topbar-right" id="mobileMenu">
+          <div class="search-filters">
+            <div class="filter-group">
+              <span class="filter-label">Origem</span>
+              <div class="filter-field">
+                <span>São Paulo</span>
+                <button
+                  type="button"
+                  class="chip-remove"
+                  aria-label="Remover origem"
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="swap-button"
+              aria-label="Trocar origem e destino"
+            >
+              ↔
+            </button>
+
+            <div class="filter-group">
+              <span class="filter-label">Destino</span>
+              <div class="filter-field">
+                <span>Chile, Santiago</span>
+                <button
+                  type="button"
+                  class="chip-remove"
+                  aria-label="Remover destino"
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Estilo de viagem</span>
+              <div class="filter-field">
+                <span>Econômico</span>
+                <button
+                  type="button"
+                  class="chip-remove"
+                  aria-label="Remover estilo"
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Hospedagem</span>
+              <div class="filter-field">
+                <span>Hotel</span>
+                <button
+                  type="button"
+                  class="chip-remove"
+                  aria-label="Remover hospedagem"
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="search-button" aria-label="Pesquisar">
+              🔍
+            </button>
+          </div>
+
+          <nav class="topbar-actions">
+            <a href="#" class="link-register">Cadastro</a>
+            <a href="#" class="button-login">Login</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h1>
+              <span>Sua viagem para</span><br />
+              Disney começa aqui
+            </h1>
+            <p>Planeje, simule e torne real</p>
+            <a href="#resumo-viagem" class="hero-cta">Começar planejamento</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-summary-wrapper" id="resumo-viagem">
+        <div class="container">
+          <div class="trip-summary">
+            <div class="summary-left">
+              <h2>Pronto para a sua viagem?</h2>
+
+              <div class="budget-row">
+                <div class="budget-box">
+                  <span class="budget-value" id="monthlyBudgetLabel"
+                    >R$ 350,00</span
+                  >
+                </div>
+
+                <button
+                  type="button"
+                  class="budget-button"
+                  id="openBudgetModal"
+                >
+                  Definir orçamento
+                </button>
+              </div>
+
+              <div class="budget-divider"></div>
+
+              <p class="summary-description">
+                Colocando seu orçamento disponível podemos montar um plano
+                financeiro para você conseguir juntar o valor ao longo dos
+                meses.
+              </p>
+            </div>
+
+            <div class="summary-right">
+              <p class="summary-small-title">Você precisa ter</p>
+              <strong class="total-price" id="tripGoalLabel">R$ 15.800</strong>
+
+              <div class="included-block">
+                <p class="included-title">Incluso:</p>
+                <div class="included-items">
+                  <span>Passagem</span>
+                  <span>Hospedagem</span>
+                  <span>Alimentação</span>
+                  <span>Transporte</span>
+                </div>
+              </div>
+
+              <div class="months-badge" id="monthsBadge">Faltam 45 meses</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="places-section">
+        <div class="container">
+          <h2 class="section-title">Lugares para visitar</h2>
+
+          <div class="places-grid">
+            <article class="place-card">
+              <span class="place-number">1</span>
+              <div class="place-top">
+                <div class="place-info">
+                  <h3>Magic Kingdom</h3>
+                  <p>
+                    Famoso pelo castelo da Cinderela, desfiles e atrações
+                    clássicas.
+                  </p>
+                </div>
+                <div class="place-image image-magic"></div>
+              </div>
+              <div class="place-bottom">
+                <a href="#" class="place-button">ver mais</a>
+                <div class="place-price">
+                  <span><strong>Ingresso:</strong> R$ 1600,00</span>
+                  <span><strong>Dólar:</strong> US$ 310,00</span>
+                </div>
+                <div class="place-hours">
+                  <span>8:00 AM</span>
+                  <span>10:00 PM</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="place-card">
+              <span class="place-number">2</span>
+              <div class="place-top">
+                <div class="place-info">
+                  <h3>EPCOT</h3>
+                  <p>Dedicado à inovação tecnológica e à cultura mundial.</p>
+                </div>
+                <div class="place-image image-epcot"></div>
+              </div>
+              <div class="place-bottom">
+                <a href="#" class="place-button">ver mais</a>
+                <div class="place-price">
+                  <span><strong>Ingresso:</strong> R$ 1600,00</span>
+                  <span><strong>Dólar:</strong> $310,00</span>
+                </div>
+                <div class="place-hours">
+                  <span>8:00 AM</span>
+                  <span>10:00 PM</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="place-card">
+              <span class="place-number">3</span>
+              <div class="place-top">
+                <div class="place-info">
+                  <h3>Disney's Hollywood Studios</h3>
+                  <p>Parque com foco em cinema, shows e atrações temáticas.</p>
+                </div>
+                <div class="place-image image-hollywood"></div>
+              </div>
+              <div class="place-bottom">
+                <a href="#" class="place-button">ver mais</a>
+                <div class="place-price">
+                  <span><strong>Ingresso:</strong> R$ 1600,00</span>
+                  <span><strong>Dólar:</strong> $310,00</span>
+                </div>
+                <div class="place-hours">
+                  <span>8:00 AM</span>
+                  <span>10:00 PM</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="place-card">
+              <span class="place-number">4</span>
+              <div class="place-top">
+                <div class="place-info">
+                  <h3>Disney's Animal Kingdom</h3>
+                  <p>
+                    Combina natureza e vida selvagem com atrações imersivas.
+                  </p>
+                </div>
+                <div class="place-image image-animal"></div>
+              </div>
+              <div class="place-bottom">
+                <a href="#" class="place-button">ver mais</a>
+                <div class="place-price">
+                  <span><strong>Ingresso:</strong> R$ 1600,00</span>
+                  <span><strong>Dólar:</strong> $310,00</span>
+                </div>
+                <div class="place-hours">
+                  <span>8:00 AM</span>
+                  <span>10:00 PM</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="transport-section">
+        <div class="container">
+          <h2 class="transport-title">Se movimente na cidade</h2>
+          <p class="transport-subtitle">
+            Os transportes mais baratos, que cabem no seu bolso.
+          </p>
+
+          <div class="timeline-area">
+            <div class="route-start"></div>
+            <div class="route-end"></div>
+
+            <div class="timeline-row top-row">
+              <div class="timeline-card">
+                <span class="timeline-date">10/05</span>
+                <h3>UBER</h3>
+                <p>Média:<br />US$ 2 | R$10</p>
+              </div>
+
+              <div class="timeline-card icon-card">
+                <span class="timeline-date">10/05</span>
+                <h3>🚶</h3>
+                <p>Grátis</p>
+              </div>
+
+              <div class="timeline-card">
+                <span class="timeline-date">10/05</span>
+                <h3>UBER</h3>
+                <p>Média:<br />US$ 2 | R$10</p>
+              </div>
+
+              <div class="timeline-card icon-card">
+                <span class="timeline-date">10/05</span>
+                <h3>🚶</h3>
+                <p>Grátis</p>
+              </div>
+
+              <div class="timeline-card icon-card">
+                <span class="timeline-date">10/05</span>
+                <h3>🚶</h3>
+                <p>Grátis</p>
+              </div>
+            </div>
+
+            <div class="timeline-row bottom-row">
+              <div class="mid-marker">📍</div>
+
+              <div class="timeline-card">
+                <span class="timeline-date">10/05</span>
+                <h3>UBER</h3>
+                <p>Média:<br />US$ 2 | R$10</p>
+              </div>
+
+              <div class="timeline-card icon-card">
+                <span class="timeline-date">10/05</span>
+                <h3>🚶</h3>
+                <p>Grátis</p>
+              </div>
+
+              <div class="timeline-card icon-card">
+                <span class="timeline-date">10/05</span>
+                <h3>🚶</h3>
+                <p>Grátis</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-left">
+          <a href="index.html" class="footer-brand">Moove</a>
+
+          <div class="language-select">
+            <span>PT - BR</span>
+            <span>▾</span>
+          </div>
+
+          <nav class="footer-nav">
+            <a href="#">Sobre a Moove</a>
+            <a href="#">Como funciona</a>
+            <a href="#">Explorar Destinos</a>
+          </nav>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" id="budgetModal">
+      <div class="modal">
+        <button
+          class="modal-close"
+          id="closeBudgetModal"
+          aria-label="Fechar modal"
+        >
+          ×
+        </button>
+        <h2>Definir orçamento mensal</h2>
+        <p>Informe quanto você consegue guardar por mês para a viagem.</p>
+
+        <label for="monthlyBudget">Valor mensal</label>
+        <input
+          type="number"
+          id="monthlyBudget"
+          min="1"
+          step="50"
+          value="350"
+          placeholder="Digite seu orçamento mensal"
+        />
+
+        <div class="modal-actions">
+          <button type="button" class="button-secondary" id="cancelBudget">
+            Cancelar
+          </button>
+          <button type="button" class="button-primary" id="saveBudget">
+            Salvar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="calculo.js"></script>
+  </body>
+</html>
